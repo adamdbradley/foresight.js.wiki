@@ -2,3 +2,4 @@ The **hi-rez** plugin helps to provide quality images to users with **high-resol
 
 * [Challenges for High-Resolution Images](//github.com/adamdbradley/hi-rez/wiki/Challenges-for-High-Resolution-Images)
 * [Server Resizing Images](//github.com/adamdbradley/hi-rez/wiki/Server-Resizing-Images)
+* [Manually Resized Images in Separate Folders](//github.com/adamdbradley/hi-rez/wiki/Manually-Resized-Images-in-Separate-Folders)
