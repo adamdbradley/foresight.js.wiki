@@ -8,4 +8,4 @@ Now if you wanted to target higher resolution displays and take advantage of the
 
 `<img src="http://www.example.com/images/500x500/product1.jpg" />`
 
-**NOTE:** If you're resizing images you should never start small and scale up. Taking a 250x250 image and resizing it to be 500x500 doesn't improve its quality, it only magnifies a lower quality iamge. When resizing images make sure you're always starting from a quality image which is larger than your desired size and scaling down.
+**NOTE:** If you're resizing images you should never start small and scale up. Taking a 250x250 image and resizing it to be 500x500 doesn't improve its quality, it only magnifies a lower quality image. When resizing images make sure you're always starting from a quality image which is larger than your desired size and scaling down.
