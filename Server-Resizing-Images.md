@@ -11,17 +11,16 @@ _**Below is just a small sample of available tutorials for the respective server
     * [Resizing an Image On-The-Fly using .NET](http://www.codeproject.com/Articles/191424/Resizing-an-Image-On-The-Fly-using-NET)
 
 * **PHP**
-    * asdf
+    * [TimThumb PHP Script](http://www.darrenhoyt.com/2008/04/02/timthumb-php-script-released/)
 
 * **Python**
-    * asdf
+    * [Image resizing tips general and for python](http://united-coders.com/christian-harms/image-resizing-tips-general-and-for-python)
 
 * **Ruby**
-    * asdf
+    * [Ruby+ImageMagick](http://www.imagemagick.org/RMagick/doc/)
 
 _**Other Image Server Resources:**_
 
 * [Open Source Image Servers (Wikipedia)](http://en.wikipedia.org/wiki/Imaging_server#Open_Source_imaging_server) 
 * [Commercial Image Server (Wikipedia)](http://en.wikipedia.org/wiki/Imaging_server#Commercial_Image_Server)
 * [CMS Image Resizing](//github.com/adamdbradley/foresight.js/wiki/Content-Management-System-Image-Resizing)
-* [Manually Resized Images in Separate Folders](//github.com/adamdbradley/foresight.js/wiki/Manually-Resized-Images-in-Separate-Folders)
