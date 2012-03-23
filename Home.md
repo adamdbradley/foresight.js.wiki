@@ -2,4 +2,3 @@ The **foresight.js** plugin helps to provide quality images to users with **high
 
 * [Challenges for High-Resolution Images](//github.com/adamdbradley/foresight.js/wiki/Challenges-for-High-Resolution-Images)
 * [Server Resizing Images](//github.com/adamdbradley/foresight.js/wiki/Server-Resizing-Images)
-* [Manually Resized Images in Separate Folders](//github.com/adamdbradley/foresight.js/wiki/Manually-Resized-Images-in-Separate-Folders)
