@@ -19,8 +19,26 @@ _**Below is just a small sample of available tutorials for the respective server
 * **Ruby**
     * [Ruby+ImageMagick](http://www.imagemagick.org/RMagick/doc/)
 
-_**Other Image Server Resources:**_
+
+_**Content Management System Image Resizing:**_
+
+Some of the common content management systems have some sort of plugin or control of some sort already available for use. Below isn't by any means the all encompassing guide to CMS image resizing, but offers a few links for well known systems. If you have any additional resources please feel free to add them.
+
+* **Drupal**
+    * [Image Resize Filter](http://drupal.org/project/image_resize_filter)
+
+* **Joomla**
+    * [Image Resize](http://extensions.joomla.org/extensions/photos-a-images/images/articles-images/5694)
+
+* **Sitecore**
+    * [Querystring Image Resizing](http://briancaos.wordpress.com/2011/02/28/sitecore-image-parameters/)
+
+* **Wordpress**
+    * [WPThumb](http://wordpress.org/extend/plugins/wp-thumb/)
+    * [IMAGE EXTRACTOR](http://wordpress.org/extend/plugins/image-extractor/)
+
+
+_**Image Server Resources:**_
 
 * [Open Source Image Servers (Wikipedia)](http://en.wikipedia.org/wiki/Imaging_server#Open_Source_imaging_server) 
 * [Commercial Image Server (Wikipedia)](http://en.wikipedia.org/wiki/Imaging_server#Commercial_Image_Server)
-* [CMS Image Resizing](//github.com/adamdbradley/foresight.js/wiki/Content-Management-System-Image-Resizing)
