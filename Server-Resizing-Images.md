@@ -14,6 +14,7 @@ _**Below is just a small sample of resources for dynamic image resizing. Please 
 
 * **PHP**
     * [TimThumb PHP Script](http://www.darrenhoyt.com/2008/04/02/timthumb-php-script-released/)
+    * [Server Side Image Resizer (CSS-Tricks)](http://css-tricks.com/snippets/php/server-side-image-resizer/)
 
 * **Python**
     * [Image resizing tips general and for python](http://united-coders.com/christian-harms/image-resizing-tips-general-and-for-python)
@@ -52,4 +53,3 @@ _**Image Server Resources:**_
 
 * [Open Source Image Servers (Wikipedia)](http://en.wikipedia.org/wiki/Imaging_server#Open_Source_imaging_server) 
 * [Commercial Image Server (Wikipedia)](http://en.wikipedia.org/wiki/Imaging_server#Commercial_Image_Server)
-
