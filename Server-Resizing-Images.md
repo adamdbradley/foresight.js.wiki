@@ -5,26 +5,30 @@ There is no standard format to do this or any standard code that works across al
 _**Below is just a small sample of resources for dynamic image resizing. Please feel free to contribute any other links which may be useful to others:**_
 
 * **Java**
-    * [Java image resizer servlet](http://greatwebguy.com/programming/java/java-image-resizer-servlet/)
     * [Google App Engine (Java): Images API](https://developers.google.com/appengine/docs/java/images/overview)
+    * [Java image resizer servlet](http://greatwebguy.com/programming/java/java-image-resizer-servlet/)
 
 * **.Net**
-    * [Resizing an Image On-The-Fly using .NET](http://www.codeproject.com/Articles/191424/Resizing-an-Image-On-The-Fly-using-NET)
+    * [Dynamic Image Resizing Using HTTP Modules](http://www.codeproject.com/Articles/28807/Dynamic-Image-Resizing-Using-HTTP-Modules)
     * [ImageResizer](http://imageresizing.net/)
+    * [Resizing an Image On-The-Fly using .NET](http://www.codeproject.com/Articles/191424/Resizing-an-Image-On-The-Fly-using-NET)
 
 * **PHP**
-    * [TimThumb PHP Script](http://www.darrenhoyt.com/2008/04/02/timthumb-php-script-released/)
+    * [How to build a scalable, caching, resizing image server](http://sumitbirla.com/2011/11/how-to-build-a-scalable-caching-resizing-image-server/)
     * [Server Side Image Resizer (CSS-Tricks)](http://css-tricks.com/snippets/php/server-side-image-resizer/)
+    * [TimThumb PHP Script](http://www.darrenhoyt.com/2008/04/02/timthumb-php-script-released/)
 
 * **Python**
-    * [Image resizing tips general and for python](http://united-coders.com/christian-harms/image-resizing-tips-general-and-for-python)
     * [Google App Engine (Python): Images API](https://developers.google.com/appengine/docs/python/images/overview)
+    * [Image resizing tips general and for python](http://united-coders.com/christian-harms/image-resizing-tips-general-and-for-python)
 
 * **Ruby**
     * [Ruby+ImageMagick](http://www.imagemagick.org/RMagick/doc/)
 
 
 _**Content Delivery Networks (CDN):**_
+
+Some content delivery networks already come with image resizing capabilities. If you know of any other please add them to the list.
 
 * [Adobe Scene7: Dynamic Imaging](http://www.scene7.com/solutions/dynamic_imaging.asp)
 * [Boxresizer](http://boxresizer.com/)
@@ -33,7 +37,7 @@ _**Content Delivery Networks (CDN):**_
 
 _**Content Management Systems (CMS):**_
 
-Some of the common content management systems have some sort of plugin or control of some sort already available for use. Below isn't by any means the all encompassing guide to CMS image resizing, but offers a few links for well known systems. If you have any additional resources please feel free to add them.
+Some of the common content management systems have some sort of plugin already available. Below isn't by any means the all encompassing guide to CMS image resizing, but offers a few links for well known systems. If you have any additional resources please feel free to add them.
 
 * **Drupal**
     * [Image Resize Filter](http://drupal.org/project/image_resize_filter)
