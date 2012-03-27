@@ -2,25 +2,35 @@ Server resizing images refers to altering the physical dimensions of an image on
 
 There is no standard format to do this or any standard code that works across all servers. However, resizing images on the server is nothing new, most (if not all) server-side languages have the ability to take an image and dynamically resize it. Depending on which platform used, such as php, java, .net, python, ruby, etc., each one has their own way to complete the task, but the overall concept is the same. 
 
-_**Below is just a small sample of available tutorials for the respective server-side languages. Please feel free to contribute useful resources:**_
+_**Below is just a small sample of resources for dynamic image resizing. Please feel free to contribute any other links which may be useful to others:**_
 
 * **Java**
     * [Java image resizer servlet](http://greatwebguy.com/programming/java/java-image-resizer-servlet/)
+    * [Google App Engine (Java): Images API](https://developers.google.com/appengine/docs/java/images/overview)
 
 * **.Net**
     * [Resizing an Image On-The-Fly using .NET](http://www.codeproject.com/Articles/191424/Resizing-an-Image-On-The-Fly-using-NET)
+    * [ImageResizer](http://imageresizing.net/)
 
 * **PHP**
     * [TimThumb PHP Script](http://www.darrenhoyt.com/2008/04/02/timthumb-php-script-released/)
 
 * **Python**
     * [Image resizing tips general and for python](http://united-coders.com/christian-harms/image-resizing-tips-general-and-for-python)
+    * [Google App Engine (Python): Images API](https://developers.google.com/appengine/docs/python/images/overview)
 
 * **Ruby**
     * [Ruby+ImageMagick](http://www.imagemagick.org/RMagick/doc/)
 
 
-_**Content Management System Image Resizing:**_
+_**Content Delivery Networks (CDN):**_
+
+* [Adobe Scene7: Dynamic Imaging](http://www.scene7.com/solutions/dynamic_imaging.asp)
+* [Boxresizer](http://boxresizer.com/)
+* [Cloudinary](http://cloudinary.com/)
+
+
+_**Content Management Systems (CMS):**_
 
 Some of the common content management systems have some sort of plugin or control of some sort already available for use. Below isn't by any means the all encompassing guide to CMS image resizing, but offers a few links for well known systems. If you have any additional resources please feel free to add them.
 
@@ -42,3 +52,4 @@ _**Image Server Resources:**_
 
 * [Open Source Image Servers (Wikipedia)](http://en.wikipedia.org/wiki/Imaging_server#Open_Source_imaging_server) 
 * [Commercial Image Server (Wikipedia)](http://en.wikipedia.org/wiki/Imaging_server#Commercial_Image_Server)
+
