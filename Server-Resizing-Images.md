@@ -10,7 +10,7 @@ _**Below is just a small sample of resources for dynamic image resizing. Please 
 * **Java**
     * [Google App Engine (Java): Images API](https://developers.google.com/appengine/docs/java/images/overview)
     * [Java image resizer servlet](http://greatwebguy.com/programming/java/java-image-resizer-servlet/)
-
+    * [imgscalr](https://github.com/thebuzzmedia/imgscalr)
 * **.Net**
     * [Dynamic Image Resizing Using HTTP Modules](http://www.codeproject.com/Articles/28807/Dynamic-Image-Resizing-Using-HTTP-Modules)
     * [ImageResizer](http://imageresizing.net/)
