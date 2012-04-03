@@ -70,3 +70,4 @@ _**Image Server Resources:**_
 
 * [Open Source Image Servers (Wikipedia)](http://en.wikipedia.org/wiki/Imaging_server#Open_Source_imaging_server) 
 * [Commercial Image Server (Wikipedia)](http://en.wikipedia.org/wiki/Imaging_server#Commercial_Image_Server)
+* ["What is the best image manipulation library?" discussion on StackOverflow](http://stackoverflow.com/questions/158756/what-is-the-best-image-manipulation-library)
