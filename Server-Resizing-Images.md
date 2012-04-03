@@ -4,6 +4,9 @@ There is no standard format to do this or any standard code that works across al
 
 _**Below is just a small sample of resources for dynamic image resizing. Please feel free to contribute any other links which may be useful to others:**_
 
+* **C**
+    * [libvips](https://github.com/jcupitt/libvips)
+
 * **Java**
     * [Google App Engine (Java): Images API](https://developers.google.com/appengine/docs/java/images/overview)
     * [Java image resizer servlet](http://greatwebguy.com/programming/java/java-image-resizer-servlet/)
