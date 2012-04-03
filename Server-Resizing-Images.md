@@ -31,6 +31,12 @@ _**Below is just a small sample of resources for dynamic image resizing. Please 
     * [rack-thumb](https://github.com/vidibus/rack-thumb)
     * [ruby-vips](https://github.com/jcupitt/ruby-vips)
 
+* **Apache Modules**
+    * [mod_pagespeed](https://developers.google.com/speed/docs/mod_pagespeed/filter-image-optimize)
+
+* **nginx Modules**
+    * [HttpImageFilterModule](http://wiki.nginx.org/HttpImageFilterModule)
+
 _**Content Delivery Networks (CDN):**_
 
 Some content delivery networks already come with image resizing capabilities. If you know of any other please add them to the list.
@@ -38,7 +44,7 @@ Some content delivery networks already come with image resizing capabilities. If
 * [Adobe Scene7: Dynamic Imaging](http://www.scene7.com/solutions/dynamic_imaging.asp)
 * [Boxresizer](http://boxresizer.com/)
 * [Cloudinary](http://cloudinary.com/)
-
+* [Google Page Speed Service](https://developers.google.com/speed/docs/pss/OptimizeImages)
 
 _**Content Management Systems (CMS):**_
 
@@ -57,6 +63,8 @@ Some of the common content management systems have some sort of plugin already a
     * [WPThumb](http://wordpress.org/extend/plugins/wp-thumb/)
     * [IMAGE EXTRACTOR](http://wordpress.org/extend/plugins/image-extractor/)
 
+* **Magnolia CMS**
+    * [Magnolia's Dynamic Imaging Module](http://documentation.magnolia-cms.com/modules/imaging.html)
 
 _**Image Server Resources:**_
 
