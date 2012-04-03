@@ -24,7 +24,9 @@ _**Below is just a small sample of resources for dynamic image resizing. Please 
 
 * **Ruby**
     * [Ruby+ImageMagick](http://www.imagemagick.org/RMagick/doc/)
-
+    * [Dragonfly](https://github.com/markevans/dragonfly)
+    * [rack-thumb](https://github.com/vidibus/rack-thumb)
+    * [ruby-vips](https://github.com/jcupitt/ruby-vips)
 
 _**Content Delivery Networks (CDN):**_
 
