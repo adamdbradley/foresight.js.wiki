@@ -45,6 +45,7 @@ Some content delivery networks already come with image resizing capabilities. If
 * [Adobe Scene7: Dynamic Imaging](http://www.scene7.com/solutions/dynamic_imaging.asp)
 * [Boxresizer](http://boxresizer.com/)
 * [Cloudinary](http://cloudinary.com/)
+* [Dynamic Image Delivery with CloudFront](http://cloudspring.com/dynamic-image-delivery-with-cloudfront/)
 * [Google Page Speed Service](https://developers.google.com/speed/docs/pss/OptimizeImages)
 
 _**Content Management Systems (CMS):**_
