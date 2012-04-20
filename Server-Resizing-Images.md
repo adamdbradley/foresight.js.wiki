@@ -62,8 +62,10 @@ Some of the common content management systems have some sort of plugin already a
     * [Querystring Image Resizing](http://briancaos.wordpress.com/2011/02/28/sitecore-image-parameters/)
 
 * **Wordpress**
+    * [Function Reference/image resize](http://codex.wordpress.org/Function_Reference/image_resize)
     * [WPThumb](http://wordpress.org/extend/plugins/wp-thumb/)
     * [IMAGE EXTRACTOR](http://wordpress.org/extend/plugins/image-extractor/)
+    * [Dynamic image resize (on the fly) using already available functions](http://core.trac.wordpress.org/ticket/15311)
 
 * **Magnolia CMS**
     * [Magnolia's Dynamic Imaging Module](http://documentation.magnolia-cms.com/modules/imaging.html)
