@@ -20,6 +20,7 @@ _**Below is just a small sample of resources for dynamic image resizing. Please 
     * [How to build a scalable, caching, resizing image server](http://sumitbirla.com/2011/11/how-to-build-a-scalable-caching-resizing-image-server/)
     * [Server Side Image Resizer (CSS-Tricks)](http://css-tricks.com/snippets/php/server-side-image-resizer/)
     * [TimThumb PHP Script](http://www.darrenhoyt.com/2008/04/02/timthumb-php-script-released/)
+    * [phpThumb](http://phpthumb.sourceforge.net/)
 
 * **Python**
     * [Google App Engine (Python): Images API](https://developers.google.com/appengine/docs/python/images/overview)
