@@ -44,7 +44,7 @@ _**Content Delivery Networks (CDN):**_
 Some content delivery networks already come with image resizing capabilities. If you know of any other please add them to the list.
 
 * [Adobe Scene7: Dynamic Imaging](http://www.scene7.com/solutions/dynamic_imaging.asp)
-* [Boxresizer](http://boxresizer.com/)
+* [CDNConnect: File management for the team with image resizing/cropping features](http://www.cdnconnect.com/) -  
 * [Cloudinary](http://cloudinary.com/)
 * [Dynamic Image Delivery with CloudFront](http://cloudspring.com/dynamic-image-delivery-with-cloudfront/)
 * [Google Page Speed Service](https://developers.google.com/speed/docs/pss/OptimizeImages)
