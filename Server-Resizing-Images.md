@@ -25,6 +25,7 @@ _**Below is just a small sample of resources for dynamic image resizing. Please 
 * **Python**
     * [Google App Engine (Python): Images API](https://developers.google.com/appengine/docs/python/images/overview)
     * [Image resizing tips general and for python](http://united-coders.com/christian-harms/image-resizing-tips-general-and-for-python)
+    * [Image Resizing Server](https://github.com/noony/ImageResizingServer)
 
 * **Ruby**
     * [Ruby+ImageMagick](http://www.imagemagick.org/RMagick/doc/)
