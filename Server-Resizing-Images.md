@@ -20,6 +20,7 @@ _**Below is just a small sample of resources for dynamic image resizing. Please 
 
 * **Node**
     * [node-gm](http://aheckmann.github.io/gm/)
+    * [imgr](https://github.com/sydneystockholm/imgr) (express/connect middleware layer on top of node-gm)
 
 * **PHP**
     * [How to build a scalable, caching, resizing image server](http://sumitbirla.com/2011/11/how-to-build-a-scalable-caching-resizing-image-server/)
