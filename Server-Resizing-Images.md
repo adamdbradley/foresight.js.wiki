@@ -16,6 +16,7 @@ _**Below is just a small sample of resources for dynamic image resizing. Please 
     * [Dynamic Image Resizing Using HTTP Modules](http://www.codeproject.com/Articles/28807/Dynamic-Image-Resizing-Using-HTTP-Modules)
     * [ImageResizer](http://imageresizing.net/)
     * [Resizing an Image On-The-Fly using .NET](http://www.codeproject.com/Articles/191424/Resizing-an-Image-On-The-Fly-using-NET)
+    * [Pixtulate, intelligent cropping and scaling of responsive images](http://www.pixtulate.com)
 
 * **Node**
     * [node-gm](http://aheckmann.github.io/gm/)
