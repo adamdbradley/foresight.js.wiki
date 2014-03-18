@@ -59,6 +59,7 @@ Some content delivery networks already come with image resizing capabilities. If
 * [Cloudinary](http://cloudinary.com/)
 * [Dynamic Image Delivery with CloudFront](http://cloudspring.com/dynamic-image-delivery-with-cloudfront/)
 * [Google Page Speed Service](https://developers.google.com/speed/docs/pss/OptimizeImages)
+* [Maiko](https://www.maikoapp.com/)
 
 _**Content Management Systems (CMS):**_
 
