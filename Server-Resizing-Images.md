@@ -34,6 +34,7 @@ _**Below is just a small sample of resources for dynamic image resizing. Please 
     * [Image Resizing Server](https://github.com/noony/ImageResizingServer)
     * [Pilbox](http://agschwender.github.io/pilbox/)
     * [Thumbor](https://github.com/globocom/thumbor)
+    * [OpenRoss](https://github.com/ssaw/openross)
 
 * **Ruby**
     * [Ruby+ImageMagick](http://www.imagemagick.org/RMagick/doc/)
