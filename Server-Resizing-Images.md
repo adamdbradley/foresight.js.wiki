@@ -41,6 +41,7 @@ _**Below is just a small sample of resources for dynamic image resizing. Please 
     * [Dragonfly](https://github.com/markevans/dragonfly)
     * [rack-thumb](https://github.com/vidibus/rack-thumb)
     * [ruby-vips](https://github.com/jcupitt/ruby-vips)
+    * [Image Server](https://github.com/blomming/image-server)
 
 * **Apache Modules**
     * [mod_pagespeed](https://developers.google.com/speed/docs/mod_pagespeed/filter-image-optimize)
