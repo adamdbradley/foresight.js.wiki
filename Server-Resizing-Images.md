@@ -21,6 +21,7 @@ _**Below is just a small sample of resources for dynamic image resizing. Please 
 * **Node**
     * [node-gm](http://aheckmann.github.io/gm/)
     * [imgr](https://github.com/sydneystockholm/imgr) (express/connect middleware layer on top of node-gm)
+    * [Image Server](https://github.com/blomming/image-server) (A full Image Resizer and Server written 100% in Node.js and used in production for years on blomming.com)
 
 * **PHP**
     * [How to build a scalable, caching, resizing image server](http://sumitbirla.com/2011/11/how-to-build-a-scalable-caching-resizing-image-server/)
@@ -41,7 +42,6 @@ _**Below is just a small sample of resources for dynamic image resizing. Please 
     * [Dragonfly](https://github.com/markevans/dragonfly)
     * [rack-thumb](https://github.com/vidibus/rack-thumb)
     * [ruby-vips](https://github.com/jcupitt/ruby-vips)
-    * [Image Server](https://github.com/blomming/image-server)
 
 * **Apache Modules**
     * [mod_pagespeed](https://developers.google.com/speed/docs/mod_pagespeed/filter-image-optimize)
