@@ -63,7 +63,7 @@ Some content delivery networks already come with image resizing capabilities. If
 * [Google Page Speed Service](https://developers.google.com/speed/docs/pss/OptimizeImages)
 * [Maiko](https://www.maikoapp.com/)
 * [WIT (WURFL Image Tailor)](http://wurfl.io/#wit)
-
+* [GetResized](http://www.getresized.com)
 
 _**Content Management Systems (CMS):**_
 
