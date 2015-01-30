@@ -48,7 +48,7 @@ _**Below is just a small sample of resources for dynamic image resizing. Please 
     * [mod_dims](https://github.com/beetlebugorg/mod_dims)
 
 * **nginx Modules**
-    * [HttpImageFilterModule](http://wiki.nginx.org/HttpImageFilterModule)
+    * [HttpImageFilterModule](http://nginx.org/en/docs/http/ngx_http_image_filter_module.html)
 
 _**Content Delivery Networks (CDN):**_
 
