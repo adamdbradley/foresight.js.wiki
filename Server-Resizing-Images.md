@@ -18,6 +18,9 @@ _**Below is just a small sample of resources for dynamic image resizing. Please 
     * [Resizing an Image On-The-Fly using .NET](http://www.codeproject.com/Articles/191424/Resizing-an-Image-On-The-Fly-using-NET)
     * [Pixtulate, intelligent cropping and scaling of responsive images](http://www.pixtulate.com)
 
+* **GoLang**
+    * [Imaginary](https://github.com/h2non/imaginary)
+
 * **Node**
     * [node-gm](http://aheckmann.github.io/gm/)
     * [imgr](https://github.com/sydneystockholm/imgr) (express/connect middleware layer on top of node-gm)
