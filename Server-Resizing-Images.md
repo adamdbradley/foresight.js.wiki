@@ -20,6 +20,7 @@ _**Below is just a small sample of resources for dynamic image resizing. Please 
 
 * **GoLang**
     * [Imaginary](https://github.com/h2non/imaginary)
+    * [Halfshell](https://github.com/oysterbooks/halfshell)
 
 * **Node**
     * [node-gm](http://aheckmann.github.io/gm/)
