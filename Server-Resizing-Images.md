@@ -63,7 +63,7 @@ Some content delivery networks already come with image resizing capabilities. If
 * [ReSRC.it](http://www.resrc.it/)
 * [Adobe Scene7: Dynamic Imaging](http://www.scene7.com/solutions/dynamic_imaging.asp)
 * [Cloudinary](http://cloudinary.com/)
-* [Dynamic Image Delivery with CloudFront](http://cloudspring.com/dynamic-image-delivery-with-cloudfront/)
+* [Dynamic Image Delivery with CloudFront](https://www.sitepoint.com/dynamic-image-delivery-with-cloudfront-2/)
 * [Google Page Speed Service](https://developers.google.com/speed/docs/pss/OptimizeImages)
 * [Maiko](https://www.maikoapp.com/)
 * [WIT (WURFL Image Tailor)](http://wurfl.io/#wit)
