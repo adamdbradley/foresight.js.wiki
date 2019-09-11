@@ -48,6 +48,9 @@ _**Below is just a small sample of resources for dynamic image resizing. Please 
     * [rack-thumb](https://github.com/vidibus/rack-thumb)
     * [ruby-vips](https://github.com/jcupitt/ruby-vips)
 
+* **Rust**
+    * [Imageflow](https://www.imageflow.io/)
+
 * **Apache Modules**
     * [mod_pagespeed](https://developers.google.com/speed/docs/mod_pagespeed/filter-image-optimize)
     * [mod_dims](https://github.com/beetlebugorg/mod_dims)
